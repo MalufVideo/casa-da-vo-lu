@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Prompt - Casa da Vó Lu</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'SF Mono', 'Consolas', monospace;
+            background: #0d1117;
+            color: #c9d1d9;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { color: #58a6ff; margin-bottom: 20px; }
+        h2 { color: #7ee787; margin: 30px 0 15px; border-bottom: 1px solid #30363d; padding-bottom: 10px; }
+        .prompt-box {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            position: relative;
+        }
+        .prompt-box pre {
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-size: 13px;
+        }
+        .copy-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #238636;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .copy-btn:hover { background: #2ea043; }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .photo-grid img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #30363d;
+        }
+        .json-link {
+            display: inline-block;
+            background: #1f6feb;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 10px 0;
+        }
+        .json-link:hover { background: #388bfd; }
+        .platform-list { list-style: none; }
+        .platform-list li {
+            background: #21262d;
+            margin: 8px 0;
+            padding: 12px;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .platform-list a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        .badge {
+            background: #238636;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Agent Prompt Package - Casa da Vó Lu</h1>
+        <p>Feed this prompt to your computer-use AI agent to automate listing publication.</p>
+
+        <a href="agent-data.json" class="json-link" target="_blank">📄 Download Structured JSON Data</a>
+
+        <h2>📸 Photos (Download All)</h2>
+        <div class="photo-grid">
+            <img src="assets/fachada-casa-jardim-bela-vista-campinas.jpg" alt="Fachada" title="1. Fachada (CAPA)">
+            <img src="assets/varanda-lateral-casa-venda.jpg" alt="Varanda" title="2. Varanda">
+            <img src="assets/sala-estar-piso-madeira-taco.jpg" alt="Interior" title="3. Interior">
+            <img src="assets/cozinha-ampla-espacosa.jpg" alt="Cozinha" title="4. Cozinha">
+            <img src="assets/quarto-suite-principal.jpg" alt="Quartos" title="5. Quartos">
+            <img src="assets/dormitorio-2-amplo.jpg" alt="Suíte" title="6. Suíte">
+            <img src="assets/detalhes-vitrais-casa-vovo-lu.jpg" alt="Detalhes" title="7. Detalhes">
+            <img src="assets/banheiro-social-completo.jpg" alt="Banheiro" title="8. Banheiro">
+            <img src="assets/area-externa-quintal-campinas.jpg" alt="Área Externa" title="9. Área Externa">
+        </div>
+
+        <h2>🎯 Target Platforms</h2>
+        <ul class="platform-list">
+            <li>
+                <span>1. OLX</span>
+                <a href="https://www.olx.com.br/anuncie" target="_blank">https://www.olx.com.br/anuncie</a>
+                <span class="badge">Priority 1</span>
+            </li>
+            <li>
+                <span>2. ZAP Imóveis</span>
+                <a href="https://www.zapimoveis.com.br/anunciar" target="_blank">https://www.zapimoveis.com.br/anunciar</a>
+                <span class="badge">Priority 2</span>
+            </li>
+            <li>
+                <span>3. Facebook Marketplace</span>
+                <a href="https://www.facebook.com/marketplace/create/rental" target="_blank">facebook.com/marketplace</a>
+                <span class="badge">Priority 3</span>
+            </li>
+            <li>
+                <span>4. ImovelWeb</span>
+                <a href="https://www.imovelweb.com.br/publicar-imovel" target="_blank">imovelweb.com.br</a>
+                <span class="badge">Priority 4</span>
+            </li>
+        </ul>
+
+        <h2>🧠 Master Prompt for Computer-Use Agent</h2>
+        <div class="prompt-box">
+            <button class="copy-btn" onclick="copyPrompt()">📋 Copy</button>
+            <pre id="master-prompt">
+# 🏠 Casa da Vó Lu - Guia de Publicação em Portais Imobiliários
+
+## 📊 Tabela Comparativa de Portais (Campinas)
+| Portal | Alcance | Perfil Ideal | Custo x Benefício | Liquidez |
+|--------|---------|--------------|-------------------|----------|
+| ZAP Imóveis | Muito Alto | Médio/Alto Padrão | Alto (Essencial) | ⭐⭐⭐⭐⭐ |
+| VivaReal | Muito Alto | Médio Padrão, 1º Imóvel | Excelente | ⭐⭐⭐⭐⭐ |
+| QuintoAndar | Alto (Crescente) | Apartamentos, Áreas Densas | Médio (Comissão) | ⭐⭐⭐⭐ |
+| OLX | Alto | Todos os Perfis | Gratuito | ⭐⭐⭐⭐ |
+| Facebook Marketplace | Alto | Todos os Perfis | Gratuito | ⭐⭐⭐ |
+
+---
+
+## ✅ PLATAFORMA 1: ZAP IMÓVEIS (Prioridade Máxima)
+**URL:** https://www.zapimoveis.com.br/anunciar
+
+### Passo a Passo:
+1. **Acesse** https://www.zapimoveis.com.br/anunciar
+2. **Clique** em "Anunciar Imóvel" ou "Começar"
+3. **Selecione** "Sou Proprietário"
+4. **Escolha** Tipo: Casa → Venda
+5. **Preencha CEP:** 13060-xxx (Jardim Bela Vista, Campinas)
+6. **Dados do Imóvel:**
+   - Título: Casa 152m² com Edícula | 3 Dorms (1 Suíte) | Jardim Bela Vista
+   - Preço: R$ 799.000
+   - Área Construída: 152 m²
+   - Área do Terreno: 259 m²
+   - Quartos: 3
+   - Suítes: 1
+   - Banheiros: 2
+   - Vagas de Garagem: 1
+   - Aceita financiamento: Sim
+7. **Descrição:** Cole o texto da seção "Descrição Completa" abaixo
+8. **Características:** 
+   ☑️ Piso de madeira ☑️ Edícula ☑️ Quintal 
+   ☑️ Vitrais ☑️ Portão eletrônico
+9. **Fotos:** Upload das 20+ fotos na ordem do arquivo JSON
+10. **Contato:** WhatsApp (11) 92055-0210
+11. **Revisar** e **Publicar**
+12. **SALVAR** URL do anúncio publicado
+
+---
+
+## ✅ PLATAFORMA 2: VIVAREAL (Prioridade Máxima)
+**URL:** https://www.vivareal.com.br/anunciar
+
+### Passo a Passo:
+1. **Acesse** https://www.vivareal.com.br/anunciar
+2. **Clique** "Anunciar Grátis"
+3. **Selecione** "Proprietário Particular"
+4. **Escolha** Casa → À Venda
+5. **Endereço:** Jardim Bela Vista, Campinas, SP
+6. **Dados do Imóvel:**
+   - Título: Casa Charmosa 152m² com Edícula - Jardim Bela Vista
+   - Preço: R$ 799.000
+   - Área Útil: 152 m²
+   - Área Total: 259 m²
+   - Quartos: 3 (1 suíte)
+   - Banheiros: 2
+   - Vagas: 1
+   - IPTU: ~R$ 200/mês
+   - Condomínio: Não (casa de rua)
+7. **Descrição:** Use a descrição "VivaReal Optimized" abaixo
+8. **Diferenciais:**
+   ☑️ Edícula independente ☑️ Piso de madeira original
+   ☑️ Quintal amplo ☑️ Localização tranquila
+9. **Fotos:** Upload em ordem (capa primeiro)
+10. **Contato:** (11) 92055-0210
+11. **Publicar**
+12. **SALVAR** URL do anúncio
+
+---
+
+## ✅ PLATAFORMA 3: QUINTOANDAR (Prioridade Alta)
+**URL:** https://www.quintoandar.com.br/proprietario
+
+### Passo a Passo:
+1. **Acesse** https://www.quintoandar.com.br/proprietario
+2. **Clique** "Anunciar meu imóvel"
+3. **Escolha** "Quero vender"
+4. **Preencha** CEP e confirme endereço
+5. **Tipo:** Casa → Venda
+6. **Características:**
+   - Quartos: 3
+   - Suítes: 1
+   - Banheiros: 2
+   - Vagas: 1
+   - Área: 152 m²
+   - Terreno: 259 m²
+7. **Diferenciais:**
+   ☑️ Edícula ☑️ Quintal ☑️ Piso de madeira
+8. **Preço:** R$ 799.000
+9. **Descrição:** Use texto adaptado
+10. **Fotos:** Upload (QuintoAndar pode agendar sessão profissional)
+11. **Contato:** Dados do proprietário
+12. **Agendar visita** de avaliação (se necessário)
+13. **SALVAR** protocolo/número do imóvel
+
+⚠️ **ATENÇÃO:** QuintoAndar cobra comissão de ~6% sobre a venda. 
+Considerar se vale versus velocidade de venda.
+
+---
+
+## ✅ PLATAFORMA 4: OLX (Prioridade Alta - Gratuito)
+**URL:** https://www.olx.com.br/anuncie
+
+### Passo a Passo:
+1. **Acesse** https://www.olx.com.br/anuncie
+2. **Login** ou criar conta
+3. **Clique** "Criar Anúncio"
+4. **Categoria:** Imóveis → Venda → Casas
+5. **Localização:** Campinas, SP - Jardim Bela Vista
+6. **Dados:**
+   - Título: Casa 152m² Jardim Bela Vista - Edícula + Quintal (max 70 chars)
+   - Preço: R$ 799.000
+   - Área: 152 m²
+   - Quartos: 3
+   - Banheiros: 2
+   - Vagas: 1
+7. **Descrição:** Use versão OLX (mais direta, com emojis)
+8. **Fotos:** Upload 20 fotos (ordem importa!)
+9. **Tipo de anúncio:** Gratuito ou Destaque (pago)
+10. **Publicar**
+11. **SALVAR** URL
+
+💡 **DICA:** Renovar anúncio a cada 7 dias para manter no topo
+
+---
+
+## ✅ PLATAFORMA 5: FACEBOOK MARKETPLACE (Gratuito)
+**URL:** https://www.facebook.com/marketplace/create/rental
+
+### Passo a Passo:
+1. **Acesse** https://www.facebook.com/marketplace/create/rental
+2. **Selecione** "Imóvel para venda" (não aluguel)
+3. **Preencha:**
+   - Título: Casa Ampla 152m² com Edícula - Jardim Bela Vista
+   - Preço: R$ 799.000
+   - Localização: Jardim Bela Vista, Campinas
+   - Tipo: Casa
+   - Quartos: 3
+   - Banheiros: 2
+4. **Descrição:** Use versão Facebook (com emojis e hashtags)
+5. **Fotos:** Upload até 10 fotos principais
+6. **Publicar**
+7. **Compartilhar** nos grupos:
+   - "Imóveis Campinas e Região"
+   - "Casas à Venda Campinas"
+   - "Imóveis Jardim Bela Vista"
+   - "Compra e Venda de Imóveis Campinas"
+8. **SALVAR** link do post
+
+---
+
+## 📁 DADOS DO IMÓVEL (Referência Rápida)
+
+| Campo | Valor |
+|-------|-------|
+| **Tipo** | Casa (venda) |
+| **Preço** | R$ 799.000 |
+| **Área Construída** | 152 m² |
+| **Área Terreno** | 259 m² |
+| **Quartos** | 3 (1 suíte) |
+| **Banheiros** | 2 |
+| **Vagas** | 1 (coberta) |
+| **Localização** | Jardim Bela Vista, Campinas-SP |
+| **WhatsApp** | (11) 92055-0210 |
+| **Site** | https://casa.onav.site |
+
+---
+
+## 📸 ORDEM DAS FOTOS
+
+1. enhanced_photo_05.jpg (CAPA - Fachada)
+2. video_tour.mp4 (VIDEO TOUR)
+3. enhanced_photo_02.jpg (Varanda)
+4. enhanced_photo_11.jpg (Interior)
+5. img_9281_seedream_opt.jpg (Cozinha)
+... (continua com todas as fotos do JSON)
+
+---
+
+## ⚠️ ERROS COMUNS E SOLUÇÕES
+
+| Problema | Solução |
+|----------|---------|
+| Login necessário | Reportar qual plataforma precisa credenciais |
+| CAPTCHA | Aguardar intervenção humana |
+| Campo não encontrado | Tentar seletores alternativos |
+| Upload falhou | Reduzir tamanho das fotos ou tentar uma por vez |
+| Preço fora do padrão | Usar formato: 799000 (sem pontos) |
+
+---
+
+## ✅ CHECKLIST FINAL
+
+- [ ] ZAP Imóveis - URL: ________________
+- [ ] VivaReal - URL: ________________
+- [ ] QuintoAndar - Protocolo: ________________
+- [ ] OLX - URL: ________________
+- [ ] Facebook - URL: ________________
+- [ ] Grupos Facebook (4+) compartilhados
+- [ ] Todas as fotos em ordem
+- [ ] WhatsApp funcionando
+- [ ] Site casadavolu verificado
+            </pre>
+        </div>
+
+        <h2>📝 Quick Copy - Descriptions</h2>
+        
+        <h3>OLX Version</h3>
+        <div class="prompt-box">
+            <button class="copy-btn" onclick="copyText('olx-desc')">📋 Copy</button>
+            <pre id="olx-desc">Casa 152m² - 3 quartos (1 suíte) - Jardim Bela Vista
+
+Terreno 259m² | Garagem coberta | Edícula com quarto + banheiro
+
+Piso em tacos. Sala ampla.
+
+Localização: Próximo à Praça Arautos da Paz.
+
+Ótimo investimento - locação imediata garantida!
+
+Valor: R$ 799.000 (aceita proposta)
+
+Agende sua visita!</pre>
+        </div>
+
+        <h3>Full Version (ZAP/ImovelWeb)</h3>
+        <div class="prompt-box">
+            <button class="copy-btn" onclick="copyText('full-desc')">📋 Copy</button>
+            <pre id="full-desc">Casa espaçosa em localização privilegiada, próxima à Praça Arautos da Paz!
+
+Imóvel pronto para morar ou investir, com excelente potencial de renda através de locação.
+
+🏠 CARACTERÍSTICAS DO IMÓVEL:
+
+📐 Área Construída: 152m²
+🌳 Terreno: 259,50m²
+🛏️ Dormitórios: 3 (sendo 1 suíte)
+🚗 Vagas: Garagem coberta
+🏡 Extra: Edícula independente com quarto e banheiro
+
+✅ DESTAQUES:
+• Sala de estar e jantar integradas
+• Escritório ideal para home office
+• Área de serviço
+• Quintal espaçoso
+• Piso em tacos de madeira original
+• Janelas em arco com vitrais decorativos
+
+📍 LOCALIZAÇÃO:
+Jardim Bela Vista, Campinas/SP - região tranquila e arborizada, próxima à Praça Arautos da Paz, com fácil acesso a comércios, escolas e transporte público.
+
+💰 INVESTIMENTO:
+Imóvel com alto potencial para locação imediata. Edícula pode ser alugada separadamente, gerando renda extra!
+
+📞 Entre em contato para agendar sua visita!</pre>
+        </div>
+
+        <h3>Facebook Version</h3>
+        <div class="prompt-box">
+            <button class="copy-btn" onclick="copyText('fb-desc')">📋 Copy</button>
+            <pre id="fb-desc">Casa ampla com 152m², 3 quartos (1 suíte)!
+
+Tem edícula nos fundos (quarto + banheiro) - perfeito pra renda extra com aluguel!
+
+✨ Destaques:
+- Terreno grande (259m²)
+- Garagem coberta
+- Piso de madeira lindo
+- Perto da Praça Arautos da Paz
+
+💵 R$ 799.000 - aceito proposta!
+
+Chama inbox pra agendar visita! 📲</pre>
+        </div>
+    </div>
+
+    <script>
+        function copyPrompt() {
+            const text = document.getElementById('master-prompt').innerText;
+            navigator.clipboard.writeText(text);
+            event.target.textContent = '✅ Copied!';
+            setTimeout(() => event.target.textContent = '📋 Copy', 2000);
+        }
+        
+        function copyText(id) {
+            const text = document.getElementById(id).innerText;
+            navigator.clipboard.writeText(text);
+            event.target.textContent = '✅ Copied!';
+            setTimeout(() => event.target.textContent = '📋 Copy', 2000);
+        }
+
+        // Load Photos into Grid & Update Prompt
+        document.addEventListener('DOMContentLoaded', async () => {
+            const photoGrid = document.querySelector('.photo-grid');
+            const promptPre = document.getElementById('master-prompt');
+            
+            if(!photoGrid) return;
+
+            try {
+                const response = await fetch('agent-data.json');
+                const data = await response.json();
+
+                if(data.photos && data.photos.length > 0) {
+                    // 1. Update Grid
+                    photoGrid.innerHTML = ''; 
+                    let fileListText = "Files (in order):\n";
+                    
+                    data.photos.forEach((photo, index) => {
+                        // Grid Image
+                        const img = document.createElement('img');
+                        img.src = `assets/${photo.file}`;
+                        img.alt = photo.alt;
+                        // img.title = `${index + 1}. ${photo.alt}`; // Removed per user request
+                        photoGrid.appendChild(img);
+                        
+                        // Text List for Prompt
+                        fileListText += `${index + 1}. ${photo.file}`;
+                        if (index === 0) fileListText += " (COVER PHOTO - use first)";
+                        fileListText += "\n";
+                    });
+
+                    // 2. Update Master Prompt Text
+                    if (promptPre) {
+                        let originalText = promptPre.innerText;
+                        // Regex to find the "Files (in order): ... " block up to the next section (## Task)
+                        // This assumes the structure is consistent: "Files (in order):" ... "## Task"
+                        // We use dotAll (s) flag equivalents [\s\S] to match newlines
+                        const regex = /(Files \(in order\):[\s\S]*?)(?=\n\n## Task)/;
+                        
+                        if (regex.test(originalText)) {
+                            // Replace just the file list part
+                           promptPre.innerText = originalText.replace(regex, fileListText.trim());
+                        } else {
+                            // Fallback if regex fails (maybe structure changed), append or just log
+                            console.warn("Could not match file list pattern in prompt text. Updating grid only.");
+                        }
+                    }
+                }
+            } catch (e) {
+                console.error("Error loading photos:", e);
+            }
+        });
+    </script>
+</body>
+</html>

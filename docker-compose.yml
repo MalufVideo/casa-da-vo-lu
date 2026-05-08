@@ -1,0 +1,18 @@
+version: "3.8"
+services:
+  web:
+    image: nginx:alpine
+    container_name: casadavolu
+    volumes:
+      - /var/www/casadavolu:/usr/share/nginx/html:ro
+    labels:
+      - traefik.enable=true
+      - "traefik.http.routers.casadavolu.rule=Host(`casa.onav.site`)"
+      - traefik.http.routers.casadavolu.entrypoints=http,https
+      - traefik.http.services.casadavolu.loadbalancer.server.port=80
+    networks:
+      - coolify
+
+networks:
+  coolify:
+    external: true

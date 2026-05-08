@@ -1,0 +1,20 @@
+# Casa da Vo Lu - Property Listing Website
+http:
+  routers:
+    casadavolu-http:
+      entryPoints:
+        - http
+      service: casadavolu
+      rule: Host(`casa.onav.site`)
+    casadavolu-https:
+      entryPoints:
+        - https
+      service: casadavolu
+      rule: Host(`casa.onav.site`)
+      tls:
+        certResolver: letsencrypt
+  services:
+    casadavolu:
+      loadBalancer:
+        servers:
+          - url: http://casadavolu-website:80

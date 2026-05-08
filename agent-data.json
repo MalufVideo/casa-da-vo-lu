@@ -1,0 +1,224 @@
+{
+  "listing": {
+    "title": "Casa 152m² com Edícula | 3 Dorms (1 Suíte) | Jardim Bela Vista",
+    "titleShort": "Casa Ampla 152m² com Edícula - Jardim Bela Vista",
+    "price": 799000,
+    "priceFormatted": "R$ 799.000",
+    "negotiable": true,
+    "minAcceptable": 750000
+  },
+  "location": {
+    "neighborhood": "Jardim Bela Vista",
+    "city": "Campinas",
+    "state": "SP",
+    "country": "Brasil",
+    "nearbyLandmark": "Praça Arautos da Paz",
+    "distanceToArautos": "2 min a pé",
+    "distanceToTaquaral": "5 min a pé",
+    "zoning": "ZC2 - Zona de Centralidade 2 (Uso Misto)",
+    "premiumContext": "Portal Oriental do Parque Portugal - Localização Premium no 'Wellness District' de Campinas"
+  },
+  "marketResearch2025": {
+    "lastUpdated": "Maio 2025",
+    "source": "CRECISP, Relatório Estratégico de Valoração",
+    "cityAverage": 4485,
+    "neighborhoodEntryLevel": 2800,
+    "neighborhoodStandard": 5500,
+    "neighborhoodPremium": 8200,
+    "valuationPremium": "40-80% acima da média de Campinas",
+    "demandTrend": "Alta Estabilidade",
+    "inventoryStatus": "Escassez de imóveis renovados",
+    "rentalYield": "0.5% a 0.7% a.m.",
+    "buyerProfile": "Executivos, Médicos, Famílias Classe Média Alta, Investidores"
+  },
+  "lifestyleHighlights": [
+    "2 min da Praça Arautos da Paz - palco de eventos culturais o ano todo",
+    "5 min da Lagoa do Taquaral (Parque Portugal) - pistas de corrida, ciclovias, quadras",
+    "Blue Zone de Campinas - foco em bem-estar e saúde",
+    "Região Pet Friendly com infraestrutura madura",
+    "Festival do Morango e Chocolate, Mostra Japão, Brew Festival, shows internacionais",
+    "Corredor gastronômico - food trucks, restaurantes japoneses, cervejas artesanais",
+    "Colégios tradicionais: Liceu, Notre Dame",
+    "8 min do Shopping Iguatemi, 12 min da Rodovia Dom Pedro I"
+  ],
+  "investmentThesis": {
+    "keyMessage": "Não se fabricam mais terrenos ao lado da Lagoa. A escassez justifica o prêmio de valorização.",
+    "uniqueSellingPoint": "Casa com terreno generoso, edícula independente, a passos do Parque Portugal",
+    "competitiveAdvantage": "Por R$ 5.200/m² você leva uma casa com quintal e edícula. No Cambuí, esse valor compra um apartamento antigo sem lazer.",
+    "zc2Benefit": "Zoneamento ZC2 garante liquidez - imóvel pode ser vendido para residência ou uso comercial (clínicas, escritórios)"
+  },
+  "specs": {
+    "builtArea": 152,
+    "lotSize": 259.5,
+    "bedrooms": 3,
+    "suites": 1,
+    "bathrooms": 2,
+    "garage": 1,
+    "propertyType": "Casa"
+  },
+  "features": [
+    "Edícula independente com quarto e banheiro",
+    "Sala de estar e jantar integradas",
+    "Escritório ideal para home office",
+    "Piso em tacos de madeira original",
+    "Janelas em arco com vitrais decorativos",
+    "Quintal espaçoso",
+    "Garagem coberta"
+  ],
+  "photos": [
+    {
+      "file": "fachada-casa-jardim-bela-vista-campinas.jpg",
+      "alt": "Fachada Principal",
+      "isCover": true
+    },
+    {
+      "file": "video_tour.mp4",
+      "alt": "Video Tour",
+      "type": "video"
+    },
+    {
+      "file": "varanda-lateral-casa-venda.jpg",
+      "alt": "Varanda Lateral"
+    },
+    {
+      "file": "sala-estar-piso-madeira-taco.jpg",
+      "alt": "Interior"
+    },
+    {
+      "file": "cozinha-ampla-espacosa.jpg",
+      "alt": "Cozinha"
+    },
+    {
+      "file": "detalhes-vitrais-casa-vovo-lu.jpg",
+      "alt": "Detalhes Internos"
+    },
+    {
+      "file": "area-externa-quintal-campinas.jpg",
+      "alt": "Área Externa"
+    },
+    {
+      "file": "entrada-principal-jardim-bela-vista.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "vista-lateral-arquitetura.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "quarto-suite-principal.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "dormitorio-2-amplo.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "banheiro-suite-renovado.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "banheiro-social-completo.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "edicula-sobrado-fundos.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "lavanderia-area-servico.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "garagem-coberta-1-vaga.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "piso-taco-madeira-preservado.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "sala-jantar-copa.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "escritorio-home-office-campinas.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "corredor-interno-distribuicao.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "fachada-noturna-casa.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "jardim-frontal-detalhes.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "vista-geral-pote-fundos.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "calcada-frente-revitalizada.jpg",
+      "alt": "Galeria"
+    },
+    {
+      "file": "portao-eletronico-fachada.jpg",
+      "alt": "Galeria"
+    }
+  ],
+  "descriptions": {
+    "full": "Casa espaçosa em localização privilegiada, próxima à Praça Arautos da Paz!\n\nImóvel pronto para morar ou investir, com excelente potencial de renda através de locação.\n\n🏠 CARACTERÍSTICAS DO IMÓVEL:\n\n📐 Área Construída: 152m²\n🌳 Terreno: 259,50m²\n🛏️ Dormitórios: 3 (sendo 1 suíte)\n🚗 Vagas: Garagem coberta\n🏡 Extra: Edícula independente com quarto e banheiro\n\n✅ DESTAQUES:\n• Sala de estar e jantar integradas\n• Escritório ideal para home office\n• Área de serviço\n• Quintal espaçoso\n• Piso em tacos de madeira original\n• Janelas em arco com vitrais decorativos\n\n📍 LOCALIZAÇÃO:\nJardim Bela Vista, Campinas/SP - região tranquila e arborizada, próxima à Praça Arautos da Paz, com fácil acesso a comércios, escolas e transporte público.\n\n💰 INVESTIMENTO:\nImóvel com alto potencial para locação imediata. Edícula pode ser alugada separadamente, gerando renda extra!\n\n📞 Entre em contato para agendar sua visita!",
+    "olx": "Casa 152m² - 3 quartos (1 suíte) - Jardim Bela Vista\n\nTerreno 259m² | Garagem coberta | Edícula com quarto + banheiro\n\nPiso em tacos. Sala ampla.\n\nLocalização: Próximo à Praça Arautos da Paz.\n\nÓtimo investimento - locação imediata garantida!\n\nValor: R$ 799.000 (aceita proposta)\n\nAgende sua visita!",
+    "facebook": "🏠 CASA À VENDA - Jardim Bela Vista, Campinas\n\nCasa ampla com 152m², 3 quartos (1 suíte)!\n\nTem edícula nos fundos (quarto + banheiro) - perfeito pra renda extra com aluguel!\n\n✨ Destaques:\n- Terreno grande (259m²)\n- Garagem coberta\n- Piso de madeira lindo\n- Perto da Praça Arautos da Paz\n\n💵 R$ 799.000 - aceito proposta!\n\nChama inbox pra agendar visita! 📲"
+  },
+  "platforms": [
+    {
+      "name": "OLX",
+      "url": "https://www.olx.com.br/anuncie",
+      "category": "Imóveis > Venda > Casas",
+      "descriptionKey": "olx",
+      "maxPhotos": 20,
+      "priority": 1
+    },
+    {
+      "name": "ZAP Imóveis",
+      "url": "https://www.zapimoveis.com.br/anunciar",
+      "category": "Proprietário > Casa > Venda",
+      "descriptionKey": "full",
+      "maxPhotos": 30,
+      "priority": 2
+    },
+    {
+      "name": "VivaReal",
+      "url": "https://www.vivareal.com.br/anunciar",
+      "category": "Proprietário > Casa > Venda",
+      "descriptionKey": "full",
+      "maxPhotos": 30,
+      "priority": 3,
+      "note": "Same account as ZAP"
+    },
+    {
+      "name": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/create/rental",
+      "category": "Imóvel para venda",
+      "descriptionKey": "facebook",
+      "maxPhotos": 10,
+      "priority": 4
+    },
+    {
+      "name": "ImovelWeb",
+      "url": "https://www.imovelweb.com.br/publicar-imovel",
+      "category": "Proprietário > Casa",
+      "descriptionKey": "full",
+      "maxPhotos": 20,
+      "priority": 5
+    }
+  ],
+  "contact": {
+    "whatsapp": "+5511920550210",
+    "whatsappLink": "https://wa.me/5511920550210?text=Oi!%20Vi%20o%20anúncio%20da%20casa%20e%20quero%20saber%20mais."
+  }
+}

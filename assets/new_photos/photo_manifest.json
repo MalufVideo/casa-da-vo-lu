@@ -1,0 +1,317 @@
+[
+  {
+    "original": "IMG_9274.jpg",
+    "new_filename": "exterior_arvore.jpg",
+    "area": "Exterior",
+    "score": 2,
+    "description": "Close-up of leaves, possibly landscaping. Low quality."
+  },
+  {
+    "original": "IMG_9275.jpg",
+    "new_filename": "quintal_folhas.jpg",
+    "area": "backyard",
+    "score": 2,
+    "description": "Close-up of tree leaves, potentially in the backyard. Poor image quality."
+  },
+  {
+    "original": "IMG_9276.jpg",
+    "new_filename": "teto_parede.jpg",
+    "area": "indoor",
+    "score": 2,
+    "description": "Close-up of a ceiling and wall junction; poor quality."
+  },
+  {
+    "original": "IMG_9277.jpg",
+    "new_filename": "quintal_arvores.jpg",
+    "area": "backyard",
+    "score": 3,
+    "description": "Close-up of trees in the backyard, poor photo quality"
+  },
+  {
+    "original": "IMG_9278.jpg",
+    "new_filename": "quintal_arvore.jpg",
+    "area": "backyard",
+    "score": 3,
+    "description": "Close-up of leaves, possibly in a backyard; poor lighting and clarity."
+  },
+  {
+    "original": "IMG_9279.jpg",
+    "new_filename": "fachada_detalhe_tijolos.jpg",
+    "area": "facade",
+    "score": 5,
+    "description": "Detail of brick wall on the facade. Low quality."
+  },
+  {
+    "original": "IMG_9280.jpg",
+    "new_filename": "chao_textura.jpg",
+    "area": "floor",
+    "score": 3,
+    "description": "Close-up of a gray textured floor. Poor lighting and blurry."
+  },
+  {
+    "original": "IMG_9281.jpg",
+    "new_filename": "textura_parede.jpg",
+    "area": "indoor",
+    "score": 2,
+    "description": "Close-up of a brown textured surface, possibly a wall. Image quality is poor."
+  },
+  {
+    "original": "IMG_9282.jpg",
+    "new_filename": "piso_cinza.jpg",
+    "area": "floor",
+    "score": 3,
+    "description": "The image shows a close-up of what appears to be a gray floor surface. Poor lighting and composition."
+  },
+  {
+    "original": "IMG_9283.jpg",
+    "new_filename": "detalhe_teto.jpg",
+    "area": "unknown",
+    "score": 2,
+    "description": "Close up of a ceiling edge."
+  },
+  {
+    "original": "IMG_9284.jpg",
+    "new_filename": "banheiro_ralo.jpg",
+    "area": "bathroom",
+    "score": 3,
+    "description": "Blurred photo of a bathroom floor drain."
+  },
+  {
+    "original": "IMG_9285.jpg",
+    "new_filename": "textura_parede_1.jpg",
+    "area": "unknown",
+    "score": 4,
+    "description": "Close-up of a wall texture. Lacks clear context or subject."
+  },
+  {
+    "original": "IMG_9286.jpg",
+    "new_filename": "banheiro_azulejos.jpg",
+    "area": "bathroom",
+    "score": 3,
+    "description": "Close-up of bathroom tiles and ceiling"
+  },
+  {
+    "original": "IMG_9287.jpg",
+    "new_filename": "superficie_cinza.jpg",
+    "area": "Surface/Material",
+    "score": 2,
+    "description": "Close-up of grey surface or textile. Low quality due to lack of context."
+  },
+  {
+    "original": "IMG_9288.jpg",
+    "new_filename": "superficie_cinzenta.jpg",
+    "area": "Unknown",
+    "score": 1,
+    "description": "The photo shows only a close-up of a gray surface. It is impossible to identify a room or area."
+  },
+  {
+    "original": "IMG_9289.jpg",
+    "new_filename": "textura_abstrata.jpg",
+    "area": "texture",
+    "score": 1,
+    "description": "Abstract texture, possibly a wall or floor covering. The image is blurry and lacking detail."
+  },
+  {
+    "original": "IMG_9291.jpg",
+    "new_filename": "teto_floral.jpg",
+    "area": "ceiling",
+    "score": 3,
+    "description": "Close-up of a ceiling with a floral pattern."
+  },
+  {
+    "original": "IMG_9292.jpg",
+    "new_filename": "teto_texturizado.jpg",
+    "area": "ceiling",
+    "score": 2,
+    "description": "Close-up shot of a textured ceiling with poor lighting and focus."
+  },
+  {
+    "original": "IMG_9293.jpg",
+    "new_filename": "abstrato.jpg",
+    "area": "other",
+    "score": 1,
+    "description": "Abstract image; not suitable for real estate purposes due to lack of identifiable information."
+  },
+  {
+    "original": "IMG_9295.jpg",
+    "new_filename": "detalhe_teto_1.jpg",
+    "area": "indoor",
+    "score": 2,
+    "description": "Close-up of a ceiling corner with poor lighting and unclear details."
+  },
+  {
+    "original": "IMG_9298.jpg",
+    "new_filename": "chao_cinza.jpg",
+    "area": "floor",
+    "score": 5,
+    "description": "Close-up of a gray floor texture, possibly in a bathroom or kitchen."
+  },
+  {
+    "original": "IMG_9299.jpg",
+    "new_filename": "garagem_porta.jpg",
+    "area": "garage",
+    "score": 2,
+    "description": "Close up of a garage door. Poor lighting and unclear."
+  },
+  {
+    "original": "IMG_9300.jpg",
+    "new_filename": "indefinido.jpg",
+    "area": "unknown",
+    "score": 2,
+    "description": "The image is blurry and lacks any discernible features for identification."
+  },
+  {
+    "original": "IMG_9301.jpg",
+    "new_filename": "banheiro_azulejo.jpg",
+    "area": "bathroom",
+    "score": 2,
+    "description": "Close but blurry view of bathroom tiles."
+  },
+  {
+    "original": "IMG_9302.jpg",
+    "new_filename": "banheiro_azulejos_vintage.jpg",
+    "area": "bathroom",
+    "score": 2,
+    "description": "Close-up of vintage bathroom tiles with poor lighting and blurry image."
+  },
+  {
+    "original": "IMG_9303.jpg",
+    "new_filename": "fachada_telhado.jpg",
+    "area": "facade",
+    "score": 6,
+    "description": "Close up of the roof trim and clouds. The lighting is a bit uneven and the angle is awkward."
+  },
+  {
+    "original": "IMG_9304.jpg",
+    "new_filename": "parede_cinza.jpg",
+    "area": "wall",
+    "score": 3,
+    "description": "Close-up of a gray wall with visible texture. Poor image quality due to low resolution and unclear focus."
+  },
+  {
+    "original": "IMG_9305.jpg",
+    "new_filename": "desconhecido.jpg",
+    "area": "unknown",
+    "score": 2,
+    "description": "Very dark image, making area identification impossible."
+  },
+  {
+    "original": "IMG_9306.jpg",
+    "new_filename": "banheiro_azulejos_1.jpg",
+    "area": "bathroom",
+    "score": 3,
+    "description": "Close-up shot of bathroom tiles. Image is blurry and poorly lit."
+  },
+  {
+    "original": "IMG_9307.jpg",
+    "new_filename": "vista_janela_ceu.jpg",
+    "area": "Window view",
+    "score": 5,
+    "description": "Image of the sky seen through a window. Average quality due to the angle and lack of clear focus."
+  },
+  {
+    "original": "IMG_9308.jpg",
+    "new_filename": "tapete.jpg",
+    "area": "carpet",
+    "score": 3,
+    "description": "Close up on a carpet surface with poor lighting and grainy quality."
+  },
+  {
+    "original": "IMG_9309.jpg",
+    "new_filename": "indefinido_1.jpg",
+    "area": "unknown",
+    "score": 1,
+    "description": "The image is of extremely poor quality and does not show any discernible room or features. It's essentially a blurry grey image."
+  },
+  {
+    "original": "IMG_9310.jpg",
+    "new_filename": "teto_textura.jpg",
+    "area": "ceiling",
+    "score": 3,
+    "description": "Close-up of a ceiling with some texture or molding. Poor lighting, blurry."
+  },
+  {
+    "original": "IMG_9311.jpg",
+    "new_filename": "teto.jpg",
+    "area": "ceiling",
+    "score": 2,
+    "description": "Close-up of a ceiling. Poor lighting and unclear composition."
+  },
+  {
+    "original": "IMG_9312.jpg",
+    "new_filename": "abstrato_1.jpg",
+    "area": "other",
+    "score": 1,
+    "description": "Abstract image with poor quality."
+  },
+  {
+    "original": "IMG_9317.jpg",
+    "new_filename": "indefinido_2.jpg",
+    "area": "Unknown",
+    "score": 1,
+    "description": "The image is completely overexposed and lacks any discernible details making room identification impossible."
+  },
+  {
+    "original": "IMG_9318.jpg",
+    "new_filename": "indefinido_3.jpg",
+    "area": "Unknown",
+    "score": 1,
+    "description": "The image is completely overexposed, making it impossible to identify the area."
+  },
+  {
+    "original": "IMG_9319.jpg",
+    "new_filename": "grade_metalica.jpg",
+    "area": "facade",
+    "score": 3,
+    "description": "Close-up of a metallic railing, possibly part of a facade."
+  },
+  {
+    "original": "IMG_9320.jpg",
+    "new_filename": "fachada_coluna.jpg",
+    "area": "facade",
+    "score": 2,
+    "description": "Close-up of a column on a building's facade with harsh lighting."
+  },
+  {
+    "original": "IMG_9321.jpg",
+    "new_filename": "vegetacao_externa.jpg",
+    "area": "exterior",
+    "score": 4,
+    "description": "Close-up of dense green foliage, possibly taken in the exterior area."
+  },
+  {
+    "original": "IMG_9322.jpg",
+    "new_filename": "quintal_arvore_1.jpg",
+    "area": "backyard",
+    "score": 2,
+    "description": "Close up view of foliage in a backyard with poor lighting and composition."
+  },
+  {
+    "original": "IMG_9323.jpg",
+    "new_filename": "ceu_nublado.jpg",
+    "area": "sky",
+    "score": 2,
+    "description": "A blurry image of the sky."
+  },
+  {
+    "original": "IMG_9325.jpg",
+    "new_filename": "ceu_azul.jpg",
+    "area": "exterior",
+    "score": 6,
+    "description": "Blue sky and trees"
+  },
+  {
+    "original": "IMG_9326.jpg",
+    "new_filename": "quintal_arvore_ceu.jpg",
+    "area": "backyard",
+    "score": 6,
+    "description": "Picture of a tree from the backyard with a blue sky as background."
+  },
+  {
+    "original": "IMG_9327.jpg",
+    "new_filename": "quintal_arvores_1.jpg",
+    "area": "backyard",
+    "score": 3,
+    "description": "Image of leaves and trees outside."
+  }
+]
